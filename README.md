@@ -1,2 +1,3 @@
-# Mirth XML to Word Converter
-Open index.html locally or upload these files to a GitHub repository. In Settings > Pages select Deploy from a branch, main, / (root). No dependencies or backend. Do not commit internal exports. Known secret field names are masked; scripts, free text and generic key/value entries may still contain secrets. Generic XML tables are used; encoded templates are not decoded. Verify output before sharing.
+# Mirth XML to Word Converter — v3
+Open index.html locally or deploy all files to GitHub Pages (main, / root).
+Client-side conversion. Do not commit internal XML exports. Review generated documents for secrets, especially scripts and free text. Update the Word table of contents with F9. Word output has not been fully tested.
